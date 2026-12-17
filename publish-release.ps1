@@ -45,11 +45,18 @@ Download FreedomPheonixSetup.exe below and run it. Your plugins, settings and lo
 SHA-256: $hash
 "@ | Set-Content -Path $notes -Encoding UTF8
 
+if (git tag -l $Version) {
+    throw "Tag $Version already exists. Use a new version number."
+}
 git tag $Version
+if ($LASTEXITCODE -ne 0) { throw "Could not create tag $Version." }
 if (-not $SkipPush) {
     git push origin HEAD
+    if ($LASTEXITCODE -ne 0) { throw "Could not push commits to origin." }
     git push origin $Version
+    if ($LASTEXITCODE -ne 0) { throw "Could not push tag $Version." }
 }
 
 gh release create $Version $setup --title "FreedomPheonix $Version" --notes-file $notes
+if ($LASTEXITCODE -ne 0) { throw "Release was not created. Run 'gh release create $Version $setup' again." }
 Write-Host "Published FreedomPheonix $Version"
