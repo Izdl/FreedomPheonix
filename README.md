@@ -58,16 +58,10 @@ The build creates `FreedomPheonixSetup.exe` in the project root. See [installer/
 
 ## Publishing a release
 
-1. Make your changes and test the app.
-2. Run the release script with a new version number:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File publish-release.ps1 1.0.1
-```
-
-The script rebuilds the installer, creates a git tag, pushes it, and creates a GitHub Release with `FreedomPheonixSetup.exe` attached. You need a GitHub repository with an `origin` remote and the GitHub CLI (`gh`) logged in.
-
-You can also publish by hand on GitHub: open **Releases**, click **Draft a new release**, choose a new tag (for example `v1.0.1`), and upload `FreedomPheonixSetup.exe` as an asset.
+1. Build the installer (see above).
+2. On GitHub, open **Releases** and click **Draft a new release**.
+3. Choose a new tag (for example `v1.0.1`), add a title and notes, and upload `FreedomPheonixSetup.exe` as an asset.
+4. Click **Publish release**.
 
 ## Project layout
 
@@ -78,7 +72,6 @@ You can also publish by hand on GitHub: open **Releases**, click **Draft a new r
 - `installer/assets/` - notice, icons, logos and generated plugin catalog
 - `installer/vendor/` - Vencord plugin feed snapshot and 7-Zip extractor
 - `installer/build.ps1` - builds `FreedomPheonixSetup.exe`
-- `publish-release.ps1` - builds and publishes a GitHub Release
 
 ## Credits and licenses
 
