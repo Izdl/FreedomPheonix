@@ -11,7 +11,7 @@ $root = Split-Path -Parent $here
 $work = Join-Path $env:TEMP "discord-installer-build"
 
 if (-not $PhoenixSource) {
-    $cand = Join-Path $env:LOCALAPPDATA "PhoeCord\phoenix-2.0.101321"
+    $cand = Join-Path $env:LOCALAPPDATA "PhoeCord\phoenix-2.0.101989"
     if (Test-Path (Join-Path $cand "Discord.exe")) { $PhoenixSource = $cand }
 }
 if (-not $EngineSource) {
@@ -19,20 +19,20 @@ if (-not $EngineSource) {
     if (Test-Path (Join-Path $cand "phoecord.exe")) { $EngineSource = $cand }
 }
 if (-not $PhoenixSource -or -not (Test-Path (Join-Path $PhoenixSource "Discord.exe"))) {
-    throw "Phoenix 2.0.101321 source not found. Set PHOENIX_SRC to a folder that holds Discord.exe."
+    throw "Phoenix 2.0.101989 source not found. Set PHOENIX_SRC to a folder that holds Discord.exe."
 }
 if (-not $EngineSource -or -not (Test-Path (Join-Path $EngineSource "phoecord.exe"))) {
-    throw "PhoeCord 1.3.5 source not found. Set PHOECORD_SRC to a folder that holds phoecord.exe and loader\version.dll."
+    throw "PhoeCord 1.4.2 source not found. Set PHOECORD_SRC to a folder that holds phoecord.exe and loader\version.dll."
 }
 $pcVersion = (& (Join-Path $EngineSource "phoecord.exe") --version 2>&1 | Out-String).Trim()
-if ($pcVersion -notmatch "1\.3\.5") {
-    throw "PhoeCord source is not 1.3.5 (found: $pcVersion)."
+if ($pcVersion -notmatch "1\.4\.2") {
+    throw "PhoeCord source is not 1.4.2 (found: $pcVersion)."
 }
 
-$expectedPhoenixHash = "fac6bd3e5632a0a7f4cd810a9b1db23590eda81123a78bdd0446c4794746d1bc"
+$expectedPhoenixHash = "12419bc30b7ed74ed5d02dbbf6da0a9ae6df7266c8d2153a9c93f461b2737085"
 $phxHash = (Get-FileHash (Join-Path $PhoenixSource "Discord.exe") -Algorithm SHA256).Hash.ToLowerInvariant()
 if ($phxHash -ne $expectedPhoenixHash) {
-    throw "Phoenix Discord.exe is not the unmodified official 2.0.101321 build (SHA-256 $phxHash)."
+    throw "Phoenix Discord.exe is not the unmodified official 2.0.101989 build (SHA-256 $phxHash)."
 }
 
 New-Item -ItemType Directory -Force -Path $work, (Join-Path $here "assets") | Out-Null
@@ -196,9 +196,9 @@ if (-not $ReusePayload -or -not (Test-Path $archive)) {
         $p = Join-Path $EngineSource $lic
         if (Test-Path $p) { Copy-Item $p (Join-Path $licDst $lic) -Force }
     }
-    $sourceTxt = "PhoeCord 1.3.5 - GPL-3.0-or-later`r`nCopyright Nanda070 and contributors`r`nSource code: https://github.com/Nanda070/phoecord/tree/v1.3.5`r`nBundled unmodified; the binary is renamed to engine.exe for the app's runtime.`r`n"
+    $sourceTxt = "PhoeCord 1.4.2 - GPL-3.0-or-later`r`nCopyright Nanda070 and contributors`r`nSource code: https://github.com/Nanda070/phoecord/tree/v1.4.2`r`nBundled unmodified; the binary is renamed to engine.exe for the app's runtime.`r`n"
     [IO.File]::WriteAllText((Join-Path $licDst "SOURCE.txt"), $sourceTxt, (New-Object Text.UTF8Encoding($false)))
-    Write-Host "Copying Phoenix 2.0.101321 files..."
+    Write-Host "Copying Phoenix 2.0.101989 files..."
     Copy-Item (Join-Path $PhoenixSource "*") $phxDst -Recurse -Force
     $sevenZip = "C:\Program Files\7-Zip\7z.exe"
     if (-not (Test-Path $sevenZip)) { throw "7-Zip not found at $sevenZip" }

@@ -29,7 +29,7 @@ namespace DiscordSetup
         public string Preview;
         public string Style; // "freedom" or "discord"
 
-        public const string AppVersion = "2.0.101321";
+        public const string AppVersion = "2.0.101989";
 
         public static Options Parse(string[] args)
         {
@@ -162,7 +162,7 @@ namespace DiscordSetup
     {
         public const string Author = "izdl";
         public const string AuthorUrl = "https://github.com/Izdl";
-        public const string PhoenixBuild = "2.0.101321";
+        public const string PhoenixBuild = "2.0.101989";
         const string PayloadMagic = "DCSETUP1";
 
         public static VencordInfo DetectVencord(List<CatalogPlugin> catalog)

@@ -9,17 +9,17 @@ WHAT THIS INSTALLER PUTS ON YOUR PC
 
   * The Discord Phoenix desktop client (Discord's own early-access client,
     unmodified and signed by Discord). The installer starts from the bundled
-    2.0.101321 client and downloads Discord's newest Stable Phoenix build,
+    2.0.101989 client and downloads Discord's newest Stable Phoenix build,
     checked against Discord's SHA-256. The app keeps following newer Stable
     builds in the background and falls back to the newest build that the
-    bundled engine can check (and, if needed, pins 2.0.101321).
+    bundled engine can check (and, if needed, pins 2.0.101989).
   * A style choice: the app and its shortcuts can use the FreedomPheonix name
     and logo, or the normal Discord name and logo.
-  * A local loader and plugin engine (PhoeCord 1.3.5, GPL-3.0-or-later) that
+  * A local loader and plugin engine (PhoeCord 1.4.2, GPL-3.0-or-later) that
     adds Vencord-compatible plugins and removes the Phoenix "select users"
     access screen. The engine is bundled unmodified and runs from this app's
     folder.
-  * A plugin list from Vencord's official plugin feed (vencord.dev). 114 of
+  * A plugin list from Vencord's official plugin feed (vencord.dev). 123 of
     Vencord's 167 user plugins have a Phoenix-compatible version here. The
     remaining plugins need the old Electron/JavaScript Discord client and
     cannot run on Phoenix.
@@ -53,13 +53,13 @@ HOW IT CONNECTS
 
 LICENSES AND SOURCES
 
-  * PhoeCord 1.3.5 - GPL-3.0-or-later. Copyright Nanda070 and contributors.
-    Source code: https://github.com/Nanda070/phoecord (tag v1.3.5)
+  * PhoeCord 1.4.2 - GPL-3.0-or-later. Copyright Nanda070 and contributors.
+    Source code: https://github.com/Nanda070/phoecord (tag v1.4.2)
     License, notice and third-party license texts are in the "licenses"
     folder inside the installed app (engine\licenses).
   * Vencord plugin catalog and plugin data - from Vencord
     (https://vencord.dev, https://github.com/Vendicated/Vencord), GPL-3.0.
-  * Discord Phoenix 2.0.101321 - Copyright Discord Inc. Distributed under
+  * Discord Phoenix 2.0.101989 - Copyright Discord Inc. Distributed under
     Discord's own terms and licenses (see ThirdPartyNotices.html in the app).
   * 7-Zip extractor (7zr.exe) - public domain, by Igor Pavlov.
   * This installer (FreedomPheonix Installer), launcher and patcher are

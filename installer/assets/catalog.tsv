@@ -7,6 +7,7 @@ BetterGifPicker	Makes the gif picker open the favourite category by default	Samw
 BetterRoleDot	Copy role colour on RoleDot (accessibility setting) click. Also allows using both RoleDot and coloured names simultaneously	V, AutumnVN	Roles, Appearance	better_role_dot	vencord
 BetterSearch	Allows you to use channel message search options that aren't normally available	theo		better_search	vencord
 BetterSessions	Enhances the sessions (devices) menu. Allows you to view exact timestamps, give each session a custom name, and receive notifications about new sessions.	amia	Notifications, Customisation, Utility	better_sessions	vencord
+BetterUploadButton	Upload with a single click, open menu with right click	fawn, V	Utility, Shortcuts	better_upload_button	vencord
 BetterYouTubeEmbeds	Block ads & bypass UMG blocks	coolelectronics, lillith <3, V	Media, Utility	better_youtube_embeds	vencord
 BiggerStreamPreview	This plugin allows you to enlarge stream previews	phil	Media, Appearance	bigger_stream_preview	vencord
 CallTimer	Adds a timer to vcs	V	Voice, Utility	call_timer	vencord
@@ -33,6 +34,7 @@ FixSpotifyEmbeds	Fixes spotify embeds being incredibly loud by letting you custo
 ForceOwnerCrown	Force the owner crown next to usernames even if the server is large.	D3SOX, Nickyux	Roles, Appearance, Servers	force_owner_crown	vencord
 FriendInvites	Create and manage friend invite links via slash commands (/create friend invite, /view friend invites, /revoke friend invites).	afn, Dziurwa	Friends, Commands	friend_invites	vencord
 FullSearchContext	Makes the message context menu in message search results have all options you'd expect	V, Syncxv	Utility	full_search_context	vencord
+GameActivityToggle	Adds a button next to the mic and deafen button to toggle game activity. Right click it to toggle Spotify activity.	Nuckyz, RuukuLada	Activity, Shortcuts	game_activity_toggle	vencord
 GifPaste	Makes picking a gif in the gif picker insert a link into the chatbox instead of instantly sending it	V	Media, Chat	gif_paste	vencord
 GifProviderSwitcher	Allows you to use Tenor or Giphy GIF search instead of Klipy	Lunascape, V	Media, Chat, Emotes	gif_provider_switcher	vencord
 GreetStickerPicker	Allows you to use any greet sticker instead of only the random one by right-clicking the 'Wave to say hi!' button	V	Emotes, Customisation	greet_sticker_picker	vencord
@@ -55,6 +57,7 @@ MusicRichPresence	Rich Presence for Last.FM/Listenbrainz	rini, V, angelcube, Rui
 MutualGroupDMs	Shows mutual group dms in profiles	amia	Friends, Appearance	mutual_group_dms	vencord
 NewGuildSettings	Automatically mute new servers and change various other settings upon joining	Glitchy, Nuckyz, carince, Mopi, GabiRP	Servers, Customisation	new_guild_settings	vencord
 NoBlockedMessages	Hides all blocked/ignored messages from chat completely	rushii, Samu, jamesbt365	Accessibility, Chat	no_blocked_messages	vencord
+NoMaskedUrlPaste	Pasting a link while having text selected will not paste as masked URL	CatNoir	Chat, Utility	no_masked_url_paste	vencord
 NoMosaic	Removes Discord image mosaic	AutumnVN	Media, Appearance, Chat	no_mosaic	vencord
 NoOnboardingDelay	Skips the slow and annoying onboarding delay	nekohaxx	Utility, Servers	no_onboarding_delay	vencord
 NoPendingCount	Removes the ping count of incoming friend requests, message requests, and nitro offers.	amia	Notifications, Appearance	no_pending_count	vencord
@@ -96,7 +99,9 @@ SilentTyping	Hide that you are typing	V, rini, Im_Banana	Chat, Privacy	silent_ty
 SortFriendRequests	Sorts friend requests by date of receipt	Megumin	Friends, Organisation	sort_friend_requests	vencord
 SpotifyControls	Adds a Spotify player above the account panel	V, afn, KraXen72, Av32000, nin0dev	Media, Activity	spotify_controls	vencord
 SpotifyShareCommands	Share your current Spotify track, album or artist via slash command (/track, /album, /artist)	katlyn	Media, Commands	spotify_share_commands	vencord
+StickerPaste	Makes picking a sticker in the sticker picker insert it into the chatbox instead of instantly sending	Im_Banana	Emotes, Chat	sticker_paste	vencord
 StreamerModeOnStream	Automatically enables streamer mode when you start streaming in Discord	icedmarina	Privacy, Utility	streamer_mode_on_stream	vencord
+SuperReactionTweaks	Customize the limit of Super Reactions playing at once, and super react by default	Fiery, ant0n	Reactions, Emotes	super_reaction_tweaks	vencord
 TextReplace	Replace text in your messages. You can find pre-made rules in the #textreplace-rules channel in Vencord's Server	AutumnVN, TheKodeToad	Chat, Customisation, Utility	text_replace	vencord
 Translate	Translate messages with Google Translate, DeepL or Kagi.	V, AshtonMemer, koish1	Chat, Utility	translate	vencord
 TypingIndicator	Adds an indicator if someone is typing on a channel.	Nuckyz, fawn, Sqaaakoi	Notifications, Appearance, Servers	typing_indicator	vencord
@@ -122,7 +127,6 @@ AutoDNDWhilePlaying	Automatically updates your online status (online, idle, dnd)
 BetterFolders	Shows server folders on dedicated sidebar and adds folder related improvements	Juby210, AutumnVN, Nuckyz	Organisation, Servers, Appearance		unavailable
 BetterRoleContext	Adds options to copy role color / edit role / view role icon when right clicking roles in the user profile or in the member list	V, goodbee, NightmareSan	Roles, Appearance		unavailable
 BetterSettings	Enhances your settings-menu-opening experience	Kyuuhachi	Appearance, Customisation, Organisation		unavailable
-BetterUploadButton	Upload with a single click, open menu with right click	fawn, V	Utility, Shortcuts		unavailable
 BlurNSFW	Blur attachments in NSFW channels until hovered	V	Privacy, Appearance		unavailable
 ConsoleJanitor	Disables annoying console messages/errors	Nuckyz, sadan	Developers, Console, Utility		unavailable
 ConsoleShortcuts	Adds shorter Aliases for many things on the window. Run `shortcutList` for a list.	V	Developers, Console, Shortcuts, Utility		unavailable
@@ -133,14 +137,12 @@ DevCompanion	Dev Companion Plugin	V	Developers, Utility		unavailable
 DisableCallIdle	Disables automatically getting kicked from a DM voice call after 3 minutes and being moved to an AFK voice channel.	Nuckyz	Voice, Utility		unavailable
 EditUsers	Customize how users appear in your Discord client.	V	Appearance, Customisation		unavailable
 F8Break	Pause the client when you press F8 with DevTools (+ breakpoints) open.	lewisakura	Developers, Shortcuts		unavailable
-GameActivityToggle	Adds a button next to the mic and deafen button to toggle game activity. Right click it to toggle Spotify activity.	Nuckyz, RuukuLada	Activity, Shortcuts		unavailable
 IgnoreActivities	Ignore activities from showing up on your status ONLY. You can configure which ones are specifically ignored from the Registered Games and Activities tabs, or use the general settings below	Nuckyz, Cookie	Activity, Privacy, Customisation		unavailable
 KeepCurrentChannel	Attempt to navigate to the channel you were in before switching accounts or loading Discord.	Nuckyz	Utility, Organisation		unavailable
 LoadingQuotes	Replace Discords loading quotes	V, KraXen72, UlyssesZhan	Appearance, Fun, Customisation		unavailable
 MutedServersActivityBadge	Keeps the servers activity badge visible even when server is muted.	NiNoX	Servers, Appearance, Activity, Voice		unavailable
 NoDevtoolsWarning	Disables the 'HOLD UP' banner in the console. As a side effect, also prevents Discord from hiding your token, which prevents random logouts.	V	Developers, Console		unavailable
 NoF1	Disables F1 help bind.	Cynosphere	Utility		unavailable
-NoMaskedUrlPaste	Pasting a link while having text selected will not paste as masked URL	CatNoir	Chat, Utility		unavailable
 NoMiddleClickPaste	Disable Linux middle-click paste - Linux only	Darxoon			unavailable
 NoServerEmojis	Do not show server emojis in the autocomplete menu.	UlyssesZhan	Emotes, Servers		unavailable
 NotificationVolume	Save your ears and set a separate volume for notifications and in-app sounds	philipbry	Notifications, Voice		unavailable
@@ -153,8 +155,6 @@ ShowAllMessageButtons	Always show all message buttons no matter if you are holdi
 ShowHiddenChannels	Shows hidden channels. Discord heavily limited this functionality. More info in the plugin settings.	BigDuck, Average React Enjoyer, D3SOX, V, Nuckyz, Nickyux, rini	Servers, Utility		unavailable
 SpotifyCrack	Free listen along, no auto-pausing in voice chat, and allows activity to continue playing when idling	Cynosphere, Nuckyz	Media, Utility, Activity		unavailable
 StartupTimings	Adds Startup Timings to the Settings menu	Megumin	Developers		unavailable
-StickerPaste	Makes picking a sticker in the sticker picker insert it into the chatbox instead of instantly sending	Im_Banana	Emotes, Chat		unavailable
-SuperReactionTweaks	Customize the limit of Super Reactions playing at once, and super react by default	Fiery, ant0n	Reactions, Emotes		unavailable
 ThemeAttributes	Adds data attributes to various elements for theming purposes	V, BoardTM	Appearance, Customisation		unavailable
 VcNarrator	Announces when users join, leave, or move voice channels via narrator	V	Voice, Accessibility		unavailable
 VencordToolbox	Adds a button to the titlebar that houses Vencord quick actions	V, AutumnVN	Utility, Developers		unavailable
@@ -180,6 +180,7 @@ gif_names	Name your GIFs so :name: in a message sends them		Phoenix extra	gif_na
 global_badges	Badges from other client mods on profiles (downloads the list from badges.equicord.org)		Phoenix extra	global_badges	extra
 hide_composer_buttons	Hide the Nitro Gift button in the chat bar (Phoenix)		Phoenix extra	hide_composer_buttons	extra
 hide_nitro_clutter	Hide the quest card and the Nitro Home, Shop and Quests rows (Phoenix)		Phoenix extra	hide_nitro_clutter	extra
+ignore_calls	Silences incoming calls from people or DMs you pick, or every call		Phoenix extra	ignore_calls	extra
 keyword_notify	Notify you when someone says one of your keywords		Phoenix extra	keyword_notify	extra
 no_accidental_calls	Hide the DM header's call buttons; call from the "+" menu or a right-click instead (Phoenix)		Phoenix extra	no_accidental_calls	extra
 no_animations	Show new and deleted messages at once, with no fade (Phoenix)		Phoenix extra	no_animations	extra
@@ -191,4 +192,5 @@ send_and_forget	Stay in the current channel after forwarding a message to one ch
 silent_delete	Replace a message, then delete it, so loggers keep the replacement		Phoenix extra	silent_delete	extra
 spoiler_mode	Send your messages and files behind a spoiler		Phoenix extra	spoiler_mode	extra
 spotify_tweaks	Keep Spotify playing while you talk in voice and its activity while you are idle (Phoenix)		Phoenix extra	spotify_tweaks	extra
+stream_codec_selector	Choose the video and audio codecs your stream offers, and a fallback video codec (Phoenix)		Phoenix extra	stream_codec_selector	extra
 voice_chat_utilities	Move, mute, deafen or disconnect everyone in a voice channel		Phoenix extra	voice_chat_utilities	extra

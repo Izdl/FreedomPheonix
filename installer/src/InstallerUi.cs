@@ -513,8 +513,8 @@ namespace DiscordSetup
             cards.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
             cards.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
             cards.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
-            Border c1 = FeatureCard("\uE896", Ui.BlurpleHi, Ui.Solid("#1C2447"), "Phoenix, included", "Discord Phoenix 2.0.101321 is bundled in this installer. Nothing else to download.");
-            Border c2 = FeatureCard("\uE71D", Ui.BadgeExtraFg, Ui.Solid("#252047"), "167 Vencord plugins", "All of Vencord's plugin list with one-click setup. 114 work on Phoenix.");
+            Border c1 = FeatureCard("\uE896", Ui.BlurpleHi, Ui.Solid("#1C2447"), "Phoenix, included", "Discord Phoenix 2.0.101989 is bundled in this installer. Nothing else to download.");
+            Border c2 = FeatureCard("\uE71D", Ui.BadgeExtraFg, Ui.Solid("#252047"), "167 Vencord plugins", "All of Vencord's plugin list with one-click setup. 123 work on Phoenix.");
             Border c3 = FeatureCard("\uE72E", Ui.GreenText, Ui.Solid("#153223"), "Clean, per-user install", "One folder in your user profile. No admin rights needed.");
             c2.Margin = new Thickness(10, 0, 10, 0);
             Grid.SetColumn(c1, 0);

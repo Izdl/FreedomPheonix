@@ -11,14 +11,14 @@ using System.Windows.Forms;
 [assembly: AssemblyProduct("Discord")]
 [assembly: AssemblyCompany("izdl")]
 [assembly: AssemblyCopyright("Made by izdl - https://github.com/Izdl")]
-[assembly: AssemblyVersion("2.0.101.321")]
-[assembly: AssemblyFileVersion("2.0.101.321")]
+[assembly: AssemblyVersion("2.0.101.989")]
+[assembly: AssemblyFileVersion("2.0.101.989")]
 
 namespace DiscordApp
 {
     static class Launcher
     {
-        const string BundledPhoenix = "2.0.101321";
+        const string BundledPhoenix = "2.0.101989";
 
         [STAThread]
         static int Main(string[] args)
@@ -59,7 +59,7 @@ namespace DiscordApp
 
         // Starts the newest Stable Phoenix build on this PC that the engine's check accepts. If a
         // newer build does not pass, an older passing build is used (ultimately the bundled one).
-        // PhoeCord 1.3.5's own follow check rejects 2.0.x builds that have no signature table, so
+        // PhoeCord's own follow check rejects 2.0.x builds that have no signature table, so
         // the launcher selects the build and uses the config pin only as a fallback.
         static string PickPhoenixBuild(string dir, string engine)
         {

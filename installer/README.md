@@ -4,8 +4,8 @@ Made by izdl - https://github.com/Izdl
 
 `FreedomPheonixSetup.exe` in the project root is a single-file, per-user installer that:
 
-- installs a bundled, unmodified Discord Phoenix 2.0.101321 client and a hidden plugin engine into one folder (`%LOCALAPPDATA%\Programs\Discord`);
-- follows Discord Phoenix Stable: at install time it asks Discord's Phoenix update manifest for the newest Stable build and downloads it with the bundled engine's verified updater (SHA-256 checked against Discord's manifest); if that fails, the bundled 2.0.101321 client is used. The launcher starts the newest Stable build on this PC that the engine's check accepts. If a newer build does not pass, it uses an older passing build; only then does the installer write the `[phoenix] build` pin as a fallback;
+- installs a bundled, unmodified Discord Phoenix 2.0.101989 client and a hidden plugin engine into one folder (`%LOCALAPPDATA%\Programs\Discord`);
+- follows Discord Phoenix Stable: at install time it asks Discord's Phoenix update manifest for the newest Stable build and downloads it with the bundled engine's verified updater (SHA-256 checked against Discord's manifest); if that fails, the bundled 2.0.101989 client is used. The launcher starts the newest Stable build on this PC that the engine's check accepts. If a newer build does not pass, it uses an older passing build; only then does the installer write the `[phoenix] build` pin as a fallback;
 - lets the user choose a style on the welcome page: FreedomPheonix (new name and logo) or normal Discord styling (name, logo and shortcuts). Reinstalls keep the style saved in `style.txt`, and silent installs accept `/style=freedom` or `/style=discord` (default is FreedomPheonix);
 - shows the full Vencord plugin list (from Vencord's official feed used by vencord.dev). On a first install every plugin is off and nothing is selected; on a reinstall the installer keeps the plugins that were enabled in the earlier PhoeCord config (target folder `data\phoecord\config.toml`, or `%APPDATA%\phoecord\config.toml`);
 - imports plugins and matching settings from Vencord, Vesktop or Equicord (`settings.json`) when found;
@@ -40,8 +40,8 @@ Everything is stored in that folder (portable engine mode): engine config, plugi
 ## Rebuild
 
 Requirements on the build PC: .NET Framework 4.x (`csc.exe`), 7-Zip, and:
-- `PHOENIX_SRC` (or default `%LOCALAPPDATA%\PhoeCord\phoenix-2.0.101321`) - the unmodified official Phoenix 2.0.101321 folder. The script checks `Discord.exe` SHA-256 (`fac6bd3e...46d1bc`).
-- `PHOECORD_SRC` (or default `%LOCALAPPDATA%\PhoeCord`) - PhoeCord 1.3.5 with `phoecord.exe` and `loader\version.dll`. The script checks `phoecord.exe --version` reports 1.3.5.
+- `PHOENIX_SRC` (or default `%LOCALAPPDATA%\PhoeCord\phoenix-2.0.101989`) - the unmodified official Phoenix 2.0.101989 folder. The script checks `Discord.exe` SHA-256 (`12419bc3...737085`).
+- `PHOECORD_SRC` (or default `%LOCALAPPDATA%\PhoeCord`) - PhoeCord 1.4.2 with `phoecord.exe` and `loader\version.dll`. The script checks `phoecord.exe --version` reports 1.4.2.
 - Internet access is optional; the build refreshes Vencord's plugin list from `https://raw.githubusercontent.com/Vencord/builds/main/plugins.json` and falls back to the bundled copy.
 
 ```powershell
@@ -54,11 +54,11 @@ Useful switches: `-CompileOnly` (UI compile check only), `-ReusePayload` (reuse 
 
 - The installer exe carries the compiled launcher/uninstaller, 7zr, the logos and the Vencord catalog as .NET resources, and the compressed engine + Phoenix payload appended after a 16-byte footer (`DCSETUP1` + payload length).
 - After extracting the payload, the installer runs `engine\engine.exe phoenix-update --release stable`, which downloads Discord's newest Stable Phoenix build from Discord's manifest, checks its SHA-256 and keeps it beside the bundled client (`phoenix\DiscordPhoenix\phoecord-builds\<version>`). Network failures log a line and the bundled client is used.
-- On install, files extract to the target folder; the engine (`PhoeCord 1.3.5`, renamed `engine.exe`) runs in its portable mode because `portable.txt` sits one level above `engine\`. Its own paths become `<install>\data\phoecord` and `<install>\data\phoenix\{local,roaming}`, and the Phoenix client is found at `<install>\phoenix\DiscordPhoenix\app`.
-- The config keeps `[phoenix] release = "stable"` without a `build` pin when the newest Stable build passes `engine.exe check`. If it fails, the installer writes `[phoenix] build = "<newest passing version>"` (normally `2.0.101321`) as a fallback.
-- The launcher picks the newest Stable build that passes `engine.exe check` and passes it with `launch --channel phoenix --build <version>` (PhoeCord 1.3.5's own follow check requires a signature table, which Discord 2.0.x builds do not have). A newer downloaded build that fails the check is held back to the previous passing build. It also starts `engine.exe phoenix-update --release stable` hidden so newer Stable builds arrive in the background.
+- On install, files extract to the target folder; the engine (`PhoeCord 1.4.2`, renamed `engine.exe`) runs in its portable mode because `portable.txt` sits one level above `engine\`. Its own paths become `<install>\data\phoecord` and `<install>\data\phoenix\{local,roaming}`, and the Phoenix client is found at `<install>\phoenix\DiscordPhoenix\app`.
+- The config keeps `[phoenix] release = "stable"` without a `build` pin when the newest Stable build passes `engine.exe check`. If it fails, the installer writes `[phoenix] build = "<newest passing version>"` (normally `2.0.101989`) as a fallback.
+- The launcher picks the newest Stable build that passes `engine.exe check` and passes it with `launch --channel phoenix --build <version>` (PhoeCord's own follow check requires a signature table, which Discord 2.0.x builds do not have). A newer downloaded build that fails the check is held back to the previous passing build. It also starts `engine.exe phoenix-update --release stable` hidden so newer Stable builds arrive in the background.
 - Plugin selection uses `engine.exe enable/disable <id>`; Vencord settings are copied with `engine.exe import-vencord --path <settings.json>`.
-- PhoeCord 1.3.5 is GPL-3.0-or-later (source: https://github.com/Nanda070/phoecord). Its license files are installed under `engine\licenses`.
+- PhoeCord 1.4.2 is GPL-3.0-or-later (source: https://github.com/Nanda070/phoecord). Its license files are installed under `engine\licenses`.
 
 ## Automatic updates
 
