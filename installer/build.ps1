@@ -192,9 +192,13 @@ if (-not $ReusePayload -or -not (Test-Path $archive)) {
     New-Item -ItemType Directory -Force -Path (Join-Path $engDst "loader"), $licDst, $phxDst | Out-Null
     Copy-Item (Join-Path $EngineSource "phoecord.exe") (Join-Path $engDst "engine.exe") -Force
     Copy-Item (Join-Path $EngineSource "loader\version.dll") (Join-Path $engDst "loader\version.dll") -Force
-    foreach ($lic in @("LICENSE", "LICENSES", "NOTICE", "TERMS.md", "TERMS.ru.md")) {
+    foreach ($lic in @("LICENSE", "NOTICE", "TERMS.md", "TERMS.ru.md")) {
         $p = Join-Path $EngineSource $lic
         if (Test-Path $p) { Copy-Item $p (Join-Path $licDst $lic) -Force }
+    }
+    $extraLic = Join-Path $EngineSource "LICENSES"
+    if (Test-Path $extraLic) {
+        Get-ChildItem -Path $extraLic -File | ForEach-Object { Copy-Item $_.FullName (Join-Path $licDst $_.Name) -Force }
     }
     $sourceTxt = "PhoeCord 1.4.2 - GPL-3.0-or-later`r`nCopyright Nanda070 and contributors`r`nSource code: https://github.com/Nanda070/phoecord/tree/v1.4.2`r`nBundled unmodified; the binary is renamed to engine.exe for the app's runtime.`r`n"
     [IO.File]::WriteAllText((Join-Path $licDst "SOURCE.txt"), $sourceTxt, (New-Object Text.UTF8Encoding($false)))
