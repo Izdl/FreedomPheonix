@@ -11,14 +11,14 @@ using System.Windows.Forms;
 [assembly: AssemblyProduct("Discord")]
 [assembly: AssemblyCompany("izdl")]
 [assembly: AssemblyCopyright("Made by izdl - https://github.com/Izdl")]
-[assembly: AssemblyVersion("2.0.101.989")]
-[assembly: AssemblyFileVersion("2.0.101.989")]
+[assembly: AssemblyVersion("2.0.102.170")]
+[assembly: AssemblyFileVersion("2.0.102.170")]
 
 namespace DiscordApp
 {
     static class Launcher
     {
-        const string BundledPhoenix = "2.0.101989";
+        const string BundledPhoenix = "2.0.102170";
 
         [STAThread]
         static int Main(string[] args)

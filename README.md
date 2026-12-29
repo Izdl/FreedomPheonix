@@ -47,8 +47,8 @@ Requirements on the build PC:
 
 - Windows with .NET Framework 4.x (`csc.exe`)
 - 7-Zip at `C:\Program Files\7-Zip\7z.exe`
-- Discord Phoenix 2.0.101989 source folder (`PHOENIX_SRC`, or default `%LOCALAPPDATA%\PhoeCord\phoenix-2.0.101989`)
-- PhoeCord 1.4.2 source folder (`PHOECORD_SRC`, or default `%LOCALAPPDATA%\PhoeCord`) with `phoecord.exe` and `loader\version.dll`
+- Discord Phoenix 2.0.102170 source folder (`PHOENIX_SRC`, or default `%LOCALAPPDATA%\PhoeCord\phoenix-2.0.102170`)
+- PhoeCord 1.6.21 source folder (`PHOECORD_SRC`, or default `%LOCALAPPDATA%\PhoeCord`) with `phoecord.exe` and `loader\version.dll`
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File installer\build.ps1
@@ -60,7 +60,7 @@ The build creates `FreedomPheonixSetup.exe` in the project root. See [installer/
 
 1. Build the installer (see above).
 2. On GitHub, open **Releases** and click **Draft a new release**.
-3. Choose a new tag (for example `v1.0.1`), add a title and notes, and upload `FreedomPheonixSetup.exe` as an asset.
+3. Choose a new tag (for example `v1.0.2`), add a title and notes, and upload `FreedomPheonixSetup.exe` as an asset.
 4. Click **Publish release**.
 
 ## Project layout
@@ -75,7 +75,7 @@ The build creates `FreedomPheonixSetup.exe` in the project root. See [installer/
 
 ## Credits and licenses
 
-- PhoeCord 1.4.2 - GPL-3.0-or-later, by Nanda070 and contributors: https://github.com/Nanda070/phoecord
+- PhoeCord 1.6.21 - GPL-3.0-or-later, by Nanda070 and contributors: https://github.com/Nanda070/phoecord
 - Vencord plugin catalog and plugin data - GPL-3.0: https://github.com/Vendicated/Vencord
 - Discord Phoenix - Copyright Discord Inc., distributed under Discord's own terms
 - 7-Zip extractor (`7zr.exe`) - public domain, by Igor Pavlov
